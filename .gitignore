@@ -1,0 +1,21 @@
+# C build artifacts
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+/build/
+/dist/
+core
+core.*
+
+# macOS
+.DS_Store
+
+# Local game state and activity logs
+pairit_lb.dat
+pairit_save.dat
+pairit_telemetry.txt
